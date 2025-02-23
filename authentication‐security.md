@@ -123,7 +123,3 @@ const isValid = speakeasy.totp.verify({
 - ✅ Store **TOTP secrets** securely.
 - ✅ Implement **backup codes** for doctors who lose authenticator access.
 - ✅ Allow doctors to **reset TOTP settings** if needed.
-
----
-
-This **Wiki Page** is structured for a **GitHub Wiki** or **Notion Wiki**. Let me know if you need any modifications! 🚀
